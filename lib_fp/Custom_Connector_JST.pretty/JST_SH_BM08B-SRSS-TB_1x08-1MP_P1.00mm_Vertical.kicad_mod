@@ -628,15 +628,15 @@
 		(roundrect_rratio 0.208333)
 		(uuid "6c190c1b-4d4a-4202-b507-991441b96f3b")
 	)
-	(model "${KICAD_LIBS_DIR}/lib_3d/Custom_Connector_JST/JST_SH_BM08B-SRSS-TB_1x08-1MP_P1.00mm_Vertical.step"
+	(model "${KICAD_LIBS_DIR}/lib_3d/Custom_Connector_JST/JST_SH_BM08B-SRSS-TB_1x08-1MP_P1.00mm_Vertical_KiCad.step"
 		(offset
-			(xyz 0 1.2 0)
+			(xyz 0 0.1 -0.07)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 0 0)
+			(xyz 0 0 0)
 		)
 	)
 )
