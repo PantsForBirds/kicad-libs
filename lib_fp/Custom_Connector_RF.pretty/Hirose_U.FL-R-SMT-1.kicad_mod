@@ -229,15 +229,15 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KICAD_LIBS_DIR}/lib_3d/Custom_Connector_RF/Hirose_U.FL-R-SMT-1.stp"
+	(model "${KICAD_LIBS_DIR}/lib_3d/Custom_Connector_RF/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step"
 		(offset
-			(xyz -55.25 -1.1 22.5)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 90 0 0)
+			(xyz 0 0 90)
 		)
 	)
 )
