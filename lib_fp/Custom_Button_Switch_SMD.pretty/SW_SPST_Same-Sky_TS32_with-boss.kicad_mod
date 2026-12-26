@@ -293,7 +293,7 @@
 		(uuid "ce55d24e-b073-4ef6-a22d-b031f28af333")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_LIBS_DIR}/lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-260-RA-SMT-TR.STEP"
+	(model "${KICAD_LIBS_DIR}/lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-RA.step"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -301,7 +301,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 -0 -180)
+			(xyz 0 0 0)
 		)
 	)
 )
