@@ -26,3 +26,9 @@ in all three files). Setup, the security model, the optional `CR_*` repository v
 |---|---|---|
 | `lib_3d/Custom_Connector_JST/JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical_KiCad.step`<br>`lib_3d/Custom_Connector_JST/JST_SH_BM08B-SRSS-TB_1x08-1MP_P1.00mm_Vertical_KiCad.step` | KiCad's 3D model library ([BM03B](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical.step), [BM08B](https://gitlab.com/kicad/libraries/kicad-packages3D/-/blob/master/Connector_JST.3dshapes/JST_SH_BM08B-SRSS-TB_1x08-1MP_P1.00mm_Vertical.step)), contents unchanged, `_KiCad` added to the name | CC-BY-SA 4.0 with KiCad's exception: boards made with them, and files generated from them, need neither name KiCad nor share alike ([text](LICENSE-KiCad-libraries.md)) |
 | `lib_3d/Custom_Connector_RF/Hirose_*.stp`<br>`lib_3d/Custom_Connector_FFC-FPC/Hirose_*.stp`<br>`lib_3d/Custom_Connector_Hirose/Hirose_*.stp` | Hirose | Hirose's |
+
+## 3D models drawn by us
+
+| File | Source |
+|---|---|
+| `lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-RA.step` | Drawn by us from the maker's datasheet ([Same Sky TS32](https://www.sameskydevices.com/product/resource/ts32.pdf), 12/09/2024, page 3) |
