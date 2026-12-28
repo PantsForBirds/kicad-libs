@@ -1,0 +1,358 @@
+{
+ "units": "mm",
+ "y_axis": "down",
+ "bbox": [
+  -16.5,
+  -3.2,
+  16.5,
+  5.0
+ ],
+ "pads": [
+  {
+   "number": "",
+   "type": "np_thru_hole",
+   "shape": "circle",
+   "at": [
+    -1.15,
+    0.0,
+    180.0
+   ],
+   "pos": [
+    -1.15,
+    0.0
+   ],
+   "angle": 180.0,
+   "size": [
+    0.9,
+    0.9
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ],
+   "drill": {
+    "shape": "circle",
+    "size": [
+     0.9,
+     0.9
+    ]
+   },
+   "layers": [
+    "F.Cu",
+    "B.Cu",
+    "F.Mask",
+    "B.Mask"
+   ],
+   "roundrect_rratio": null,
+   "chamfer_ratio": null,
+   "chamfer": null,
+   "rect_delta": null,
+   "anchor": null,
+   "primitives": [],
+   "solder_mask_margin": null
+  },
+  {
+   "number": "",
+   "type": "np_thru_hole",
+   "shape": "circle",
+   "at": [
+    1.15,
+    0.0,
+    180.0
+   ],
+   "pos": [
+    1.15,
+    0.0
+   ],
+   "angle": 180.0,
+   "size": [
+    0.9,
+    0.9
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ],
+   "drill": {
+    "shape": "circle",
+    "size": [
+     0.9,
+     0.9
+    ]
+   },
+   "layers": [
+    "F.Cu",
+    "B.Cu",
+    "F.Mask",
+    "B.Mask"
+   ],
+   "roundrect_rratio": null,
+   "chamfer_ratio": null,
+   "chamfer": null,
+   "rect_delta": null,
+   "anchor": null,
+   "primitives": [],
+   "solder_mask_margin": null
+  },
+  {
+   "number": "1",
+   "type": "smd",
+   "shape": "roundrect",
+   "at": [
+    2.1,
+    1.3,
+    180.0
+   ],
+   "pos": [
+    2.1,
+    1.3
+   ],
+   "angle": 180.0,
+   "size": [
+    0.9,
+    1.2
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ],
+   "drill": null,
+   "layers": [
+    "F.Cu",
+    "F.Mask",
+    "F.Paste"
+   ],
+   "roundrect_rratio": 0.15,
+   "chamfer_ratio": null,
+   "chamfer": null,
+   "rect_delta": null,
+   "anchor": null,
+   "primitives": [],
+   "solder_mask_margin": null
+  },
+  {
+   "number": "2",
+   "type": "smd",
+   "shape": "roundrect",
+   "at": [
+    -2.1,
+    1.3,
+    180.0
+   ],
+   "pos": [
+    -2.1,
+    1.3
+   ],
+   "angle": 180.0,
+   "size": [
+    0.9,
+    1.2
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ],
+   "drill": null,
+   "layers": [
+    "F.Cu",
+    "F.Mask",
+    "F.Paste"
+   ],
+   "roundrect_rratio": 0.15,
+   "chamfer_ratio": null,
+   "chamfer": null,
+   "rect_delta": null,
+   "anchor": null,
+   "primitives": [],
+   "solder_mask_margin": null
+  },
+  {
+   "number": "SH",
+   "type": "smd",
+   "shape": "custom",
+   "at": [
+    -4.0,
+    -0.9,
+    0.0
+   ],
+   "pos": [
+    -4.0,
+    -0.9
+   ],
+   "angle": 0.0,
+   "size": [
+    0.4,
+    0.4
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ],
+   "drill": null,
+   "layers": [
+    "F.Cu",
+    "F.Mask",
+    "F.Paste"
+   ],
+   "roundrect_rratio": null,
+   "chamfer_ratio": null,
+   "chamfer": null,
+   "rect_delta": null,
+   "anchor": "rect",
+   "primitives": [
+    {
+     "type": "poly",
+     "pts": [
+      [
+       -0.2,
+       -0.2
+      ],
+      [
+       1.3,
+       -0.2
+      ],
+      [
+       1.3,
+       0.4
+      ],
+      [
+       0.6,
+       0.4
+      ],
+      [
+       0.6,
+       1.1
+      ],
+      [
+       -0.2,
+       1.1
+      ]
+     ],
+     "source": {
+      "kind": "poly",
+      "width": 0.001,
+      "filled": true
+     }
+    }
+   ],
+   "solder_mask_margin": null
+  },
+  {
+   "number": "SH",
+   "type": "smd",
+   "shape": "custom",
+   "at": [
+    4.0,
+    -0.9,
+    0.0
+   ],
+   "pos": [
+    4.0,
+    -0.9
+   ],
+   "angle": 0.0,
+   "size": [
+    0.4,
+    0.4
+   ],
+   "offset": [
+    0.0,
+    0.0
+   ],
+   "drill": null,
+   "layers": [
+    "F.Cu",
+    "F.Mask",
+    "F.Paste"
+   ],
+   "roundrect_rratio": null,
+   "chamfer_ratio": null,
+   "chamfer": null,
+   "rect_delta": null,
+   "anchor": "rect",
+   "primitives": [
+    {
+     "type": "poly",
+     "pts": [
+      [
+       0.2,
+       -0.2
+      ],
+      [
+       -1.3,
+       -0.2
+      ],
+      [
+       -1.3,
+       0.4
+      ],
+      [
+       -0.6,
+       0.4
+      ],
+      [
+       -0.6,
+       1.1
+      ],
+      [
+       0.2,
+       1.1
+      ]
+     ],
+     "source": {
+      "kind": "poly",
+      "width": 0.001,
+      "filled": true
+     }
+    }
+   ],
+   "solder_mask_margin": null
+  }
+ ],
+ "courtyard": {
+  "F": [
+   [
+    [
+     -4.5,
+     2.175
+    ],
+    [
+     -4.5,
+     -2.175
+    ]
+   ],
+   [
+    [
+     4.5,
+     -2.175
+    ],
+    [
+     -4.5,
+     -2.175
+    ]
+   ],
+   [
+    [
+     4.5,
+     2.175
+    ],
+    [
+     -4.5,
+     2.175
+    ]
+   ],
+   [
+    [
+     4.5,
+     2.175
+    ],
+    [
+     4.5,
+     -2.175
+    ]
+   ]
+  ],
+  "B": []
+ },
+ "edge_cuts": []
+}

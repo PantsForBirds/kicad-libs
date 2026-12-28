@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "generator": "deterministic checks + KLC",
+ "generated_at": "2026-12-28T22:35:13+00:00",
+ "summary_markdown": "Reviewed **1** item(s): 0 fail, 1 warn, 0 pass. 1 PR-level finding(s) (unreferenced 3D model files).",
+ "items": {
+  "footprint:Custom_Button_Switch_SMD:SW_SPST_Same-Sky_TS32_with-boss": {
+   "verdict": "warn",
+   "summary": "Deterministic checks: 0 error(s), 3 warning(s), 4 info. ",
+   "datasheet_used": "https://www.sameskydevices.com/product/resource/ts32.pdf",
+   "findings": [
+    {
+     "severity": "warning",
+     "category": "klc",
+     "message": "Courtyard clearance is only 0.175 mm on at least one side (KLC typical 0.25 mm; bounding-box approximation).",
+     "line": 98,
+     "path": "lib_fp/Custom_Button_Switch_SMD.pretty/SW_SPST_Same-Sky_TS32_with-boss.kicad_mod"
+    },
+    {
+     "severity": "warning",
+     "category": "klc",
+     "message": "KLC F5.2: Some fabrication layer lines have a width outside allowed range of [0.1mm - 0.15mm]; - Line (-3.5,-1.3) -> (3.5,-1.3) on layer 'F.Fab' has width '0.01' ([F5.2](https://klc.kicad.org/footprint/f5/f5.2/))",
+     "line": null,
+     "path": "lib_fp/Custom_Button_Switch_SMD.pretty/SW_SPST_Same-Sky_TS32_with-boss.kicad_mod"
+    },
+    {
+     "severity": "warning",
+     "category": "klc",
+     "message": "KLC F5.3: Courtyard lines are not on 0.01mm grid; - Line (-4.5,2.175) -> (-4.5,-2.175) on layer 'F.CrtYd'; - Line (4.5,-2.175) -> (-4.5,-2.175) on layer 'F.CrtYd'; - Line (4.5,2.175) -> (-4.5,2.175) on layer 'F.CrtYd'; - Line (4.5,2.175) -> (4.5,-2.175) on layer 'F.CrtYd' ([F5.3](https://klc.kicad.org/footprint/f5/f5.3/))",
+     "line": null,
+     "path": "lib_fp/Custom_Button_Switch_SMD.pretty/SW_SPST_Same-Sky_TS32_with-boss.kicad_mod"
+    },
+    {
+     "severity": "info",
+     "category": "klc",
+     "message": "Pad numbers used more than once: SH×2 (fine for split exposed pads / shields; check it is intended).",
+     "line": 1,
+     "path": "lib_fp/Custom_Button_Switch_SMD.pretty/SW_SPST_Same-Sky_TS32_with-boss.kicad_mod"
+    },
+    {
+     "severity": "info",
+     "category": "klc",
+     "message": "KLC F6.2: Footprint anchor does not match calculated center of Pads or F.Fab; - calculated center for Pads [0.0,0.4mm]; - calculated center for F.Fab [0.0,-0.25mm] ([F6.2](https://klc.kicad.org/footprint/f6/f6.2/))",
+     "line": null,
+     "path": "lib_fp/Custom_Button_Switch_SMD.pretty/SW_SPST_Same-Sky_TS32_with-boss.kicad_mod"
+    },
+    {
+     "severity": "info",
+     "category": "klc",
+     "message": "KLC F9.3: 3D model rotation is not {'x': 0, 'y': 0, 'z': 0}. Found {'x': -90, 'y': 0, 'z': -180} ([F9.3](https://klc.kicad.org/footprint/f9/f9.3/))",
+     "line": null,
+     "path": "lib_fp/Custom_Button_Switch_SMD.pretty/SW_SPST_Same-Sky_TS32_with-boss.kicad_mod"
+    },
+    {
+     "severity": "info",
+     "category": "klc",
+     "message": "KLC F9.3: 3D model name is different from footprint name (found 'TS32-7-35-BK-B-260-RA-SMT-TR', expected 'SW_SPST_Same-Sky_TS32_with-boss') ([F9.3](https://klc.kicad.org/footprint/f9/f9.3/))",
+     "line": null,
+     "path": "lib_fp/Custom_Button_Switch_SMD.pretty/SW_SPST_Same-Sky_TS32_with-boss.kicad_mod"
+    }
+   ],
+   "checks": [
+    {
+     "name": "Datasheet reference present",
+     "result": "pass",
+     "detail": "URL found in descr/Datasheet"
+    },
+    {
+     "name": "Fab outline present",
+     "result": "pass",
+     "detail": "8 fab segments"
+    },
+    {
+     "name": "${REFERENCE} text on F.Fab",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "name": "Courtyard present",
+     "result": "pass",
+     "detail": "4 courtyard segments"
+    },
+    {
+     "name": "Courtyard clearance >= 0.25 mm",
+     "result": "fail",
+     "detail": "min margin 0.175 mm (pads and fab vs courtyard, bounding boxes)"
+    },
+    {
+     "name": "Silkscreen does not overlap pads",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "name": "3D model present",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "name": "KiCad KLC checker (kicad-library-utils)",
+     "result": "fail",
+     "detail": "5 violation(s)"
+    }
+   ],
+   "klc": {
+    "status": "ok",
+    "attempts": 1
+   }
+  }
+ },
+ "pr_findings": [
+  {
+   "severity": "warning",
+   "category": "3d-model",
+   "path": "lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-RA.step",
+   "line": null,
+   "message": "3D model file `lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-RA.step` is added/changed in this PR but no footprint references it.",
+   "suggestion": "Reference it from the footprint it belongs to, or drop it from the PR."
+  }
+ ]
+}

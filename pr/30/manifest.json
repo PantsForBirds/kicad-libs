@@ -1,0 +1,718 @@
+{
+ "schema": 1,
+ "repo": "PantsForBirds/kicad-libs",
+ "pr": 30,
+ "base_sha": "50de1f1dd3a74b8134d87418e4cb3478fb10d42c",
+ "base_ref_sha": "50de1f1dd3a74b8134d87418e4cb3478fb10d42c",
+ "head_sha": "39e959244e0bee3abec254fa0d2094f6f35e6136",
+ "generated_at": "2026-12-28T22:34:34+00:00",
+ "kicad_version": "10.0",
+ "generator": "kipr library render (built-in SVG renderer)",
+ "changed_3d_files": [
+  "lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-260-RA-SMT-TR.STEP",
+  "lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-RA.step"
+ ],
+ "unreferenced_changed_3d_files": [
+  "lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-RA.step"
+ ],
+ "reencoded_files": [],
+ "fonts": null,
+ "items": [
+  {
+   "id": "footprint:Custom_Button_Switch_SMD:SW_SPST_Same-Sky_TS32_with-boss",
+   "slug": "footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss",
+   "kind": "footprint",
+   "library": "Custom_Button_Switch_SMD",
+   "name": "SW_SPST_Same-Sky_TS32_with-boss",
+   "status": "modified",
+   "path": "lib_fp/Custom_Button_Switch_SMD.pretty/SW_SPST_Same-Sky_TS32_with-boss.kicad_mod",
+   "line_range": {
+    "head": [
+     1,
+     307
+    ],
+    "base": [
+     1,
+     307
+    ]
+   },
+   "properties": {
+    "head": {
+     "Reference": "REF**",
+     "Value": "SW_SPST_Same-Sky_TS32_with-boss",
+     "Datasheet": "",
+     "Description": "",
+     "Footprint": "Custom_Button_Switch_SMD:SW_SPST_Same-Sky_TS32_with-boss",
+     "descr": "Microminiature SMT Side Actuated, 7.0 x 2.5 x 3.5mm with pegs, https://www.sameskydevices.com/product/resource/ts32.pdf",
+     "tags": "Switch SPST TS32"
+    },
+    "base": {
+     "Reference": "REF**",
+     "Value": "SW_SPST_Same-Sky_TS32_with-boss",
+     "Datasheet": "",
+     "Description": "",
+     "Footprint": "Custom_Button_Switch_SMD:SW_SPST_Same-Sky_TS32_with-boss",
+     "descr": "Microminiature SMT Side Actuated, 7.0 x 2.5 x 3.5mm with pegs, https://www.sameskydevices.com/product/resource/ts32.pdf",
+     "tags": "Switch SPST TS32"
+    }
+   },
+   "datasheet": {
+    "url": "https://www.sameskydevices.com/product/resource/ts32.pdf",
+    "local": null,
+    "file": null
+   },
+   "model3d": [
+    {
+     "path_raw": "${KICAD_LIBS_DIR}/lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-260-RA-SMT-TR.STEP",
+     "resolved": "lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-260-RA-SMT-TR.STEP",
+     "exists": true,
+     "changed": true,
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "rotate": [
+      -90.0,
+      0.0,
+      -180.0
+     ],
+     "hide": false,
+     "file": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/model_1.step",
+     "side": "head"
+    }
+   ],
+   "stats": {
+    "head": {
+     "pad_count": 6,
+     "smd_count": 4,
+     "tht_count": 0,
+     "npth_count": 2,
+     "unique_pad_numbers": [
+      "1",
+      "2",
+      "SH"
+     ],
+     "pad_number_count": 3,
+     "pads": [
+      {
+       "number": "",
+       "type": "np_thru_hole",
+       "shape": "circle",
+       "size": [
+        0.9,
+        0.9
+       ],
+       "at": [
+        -1.15,
+        0.0,
+        180.0
+       ],
+       "pos": [
+        -1.15,
+        0.0
+       ],
+       "angle": 180.0,
+       "drill": [
+        0.9,
+        0.9
+       ],
+       "layers": [
+        "F.Cu",
+        "B.Cu",
+        "F.Mask",
+        "B.Mask"
+       ],
+       "roundrect_rratio": null
+      },
+      {
+       "number": "",
+       "type": "np_thru_hole",
+       "shape": "circle",
+       "size": [
+        0.9,
+        0.9
+       ],
+       "at": [
+        1.15,
+        0.0,
+        180.0
+       ],
+       "pos": [
+        1.15,
+        0.0
+       ],
+       "angle": 180.0,
+       "drill": [
+        0.9,
+        0.9
+       ],
+       "layers": [
+        "F.Cu",
+        "B.Cu",
+        "F.Mask",
+        "B.Mask"
+       ],
+       "roundrect_rratio": null
+      },
+      {
+       "number": "1",
+       "type": "smd",
+       "shape": "roundrect",
+       "size": [
+        0.9,
+        1.2
+       ],
+       "at": [
+        2.1,
+        1.3,
+        180.0
+       ],
+       "pos": [
+        2.1,
+        1.3
+       ],
+       "angle": 180.0,
+       "drill": null,
+       "layers": [
+        "F.Cu",
+        "F.Mask",
+        "F.Paste"
+       ],
+       "roundrect_rratio": 0.15
+      },
+      {
+       "number": "2",
+       "type": "smd",
+       "shape": "roundrect",
+       "size": [
+        0.9,
+        1.2
+       ],
+       "at": [
+        -2.1,
+        1.3,
+        180.0
+       ],
+       "pos": [
+        -2.1,
+        1.3
+       ],
+       "angle": 180.0,
+       "drill": null,
+       "layers": [
+        "F.Cu",
+        "F.Mask",
+        "F.Paste"
+       ],
+       "roundrect_rratio": 0.15
+      },
+      {
+       "number": "SH",
+       "type": "smd",
+       "shape": "custom",
+       "size": [
+        0.4,
+        0.4
+       ],
+       "at": [
+        -4.0,
+        -0.9,
+        0.0
+       ],
+       "pos": [
+        -4.0,
+        -0.9
+       ],
+       "angle": 0.0,
+       "drill": null,
+       "layers": [
+        "F.Cu",
+        "F.Mask",
+        "F.Paste"
+       ],
+       "roundrect_rratio": null
+      },
+      {
+       "number": "SH",
+       "type": "smd",
+       "shape": "custom",
+       "size": [
+        0.4,
+        0.4
+       ],
+       "at": [
+        4.0,
+        -0.9,
+        0.0
+       ],
+       "pos": [
+        4.0,
+        -0.9
+       ],
+       "angle": 0.0,
+       "drill": null,
+       "layers": [
+        "F.Cu",
+        "F.Mask",
+        "F.Paste"
+       ],
+       "roundrect_rratio": null
+      }
+     ],
+     "pad_extent": [
+      -4.2005,
+      -1.1005,
+      4.2005,
+      1.9
+     ],
+     "courtyard_bbox": [
+      -4.525,
+      -2.2,
+      4.525,
+      2.2
+     ],
+     "courtyard_size": [
+      9.05,
+      4.4
+     ],
+     "layers": [
+      "B.Mask",
+      "B.Cu",
+      "F.Paste",
+      "F.Mask",
+      "F.Cu",
+      "F.SilkS",
+      "F.Fab",
+      "F.CrtYd"
+     ],
+     "has_courtyard": true,
+     "has_fab": true,
+     "has_silk": true,
+     "reference_on_silk": true,
+     "reference_on_fab": true,
+     "attr": [
+      "smd"
+     ],
+     "pin1": {
+      "pad1_exists": true,
+      "pad1_pos": [
+       2.1,
+       1.3
+      ],
+      "pad1_shape_distinct": false,
+      "silk_marker_near_pad1": true,
+      "fab_marker_near_pad1": false
+     },
+     "models": [
+      "${KICAD_LIBS_DIR}/lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-260-RA-SMT-TR.STEP"
+     ],
+     "zones": 0,
+     "texts": [
+      {
+       "text": "REF**",
+       "layer": "F.SilkS",
+       "hidden": false
+      },
+      {
+       "text": "SW_SPST_Same-Sky_TS32_with-boss",
+       "layer": "F.Fab",
+       "hidden": false
+      },
+      {
+       "text": "",
+       "layer": "F.Fab",
+       "hidden": true
+      },
+      {
+       "text": "",
+       "layer": "F.Fab",
+       "hidden": true
+      },
+      {
+       "text": "${REFERENCE}",
+       "layer": "F.Fab",
+       "hidden": false
+      }
+     ]
+    },
+    "base": {
+     "pad_count": 6,
+     "smd_count": 4,
+     "tht_count": 0,
+     "npth_count": 2,
+     "unique_pad_numbers": [
+      "1",
+      "2",
+      "SH"
+     ],
+     "pad_number_count": 3,
+     "pads": [
+      {
+       "number": "",
+       "type": "np_thru_hole",
+       "shape": "circle",
+       "size": [
+        0.9,
+        0.9
+       ],
+       "at": [
+        -1.15,
+        0.0,
+        180.0
+       ],
+       "pos": [
+        -1.15,
+        0.0
+       ],
+       "angle": 180.0,
+       "drill": [
+        0.9,
+        0.9
+       ],
+       "layers": [
+        "F.Cu",
+        "B.Cu",
+        "F.Mask",
+        "B.Mask"
+       ],
+       "roundrect_rratio": null
+      },
+      {
+       "number": "",
+       "type": "np_thru_hole",
+       "shape": "circle",
+       "size": [
+        0.9,
+        0.9
+       ],
+       "at": [
+        1.15,
+        0.0,
+        180.0
+       ],
+       "pos": [
+        1.15,
+        0.0
+       ],
+       "angle": 180.0,
+       "drill": [
+        0.9,
+        0.9
+       ],
+       "layers": [
+        "F.Cu",
+        "B.Cu",
+        "F.Mask",
+        "B.Mask"
+       ],
+       "roundrect_rratio": null
+      },
+      {
+       "number": "1",
+       "type": "smd",
+       "shape": "roundrect",
+       "size": [
+        0.9,
+        1.2
+       ],
+       "at": [
+        2.1,
+        1.3,
+        180.0
+       ],
+       "pos": [
+        2.1,
+        1.3
+       ],
+       "angle": 180.0,
+       "drill": null,
+       "layers": [
+        "F.Cu",
+        "F.Mask",
+        "F.Paste"
+       ],
+       "roundrect_rratio": 0.15
+      },
+      {
+       "number": "2",
+       "type": "smd",
+       "shape": "roundrect",
+       "size": [
+        0.9,
+        1.2
+       ],
+       "at": [
+        -2.1,
+        1.3,
+        180.0
+       ],
+       "pos": [
+        -2.1,
+        1.3
+       ],
+       "angle": 180.0,
+       "drill": null,
+       "layers": [
+        "F.Cu",
+        "F.Mask",
+        "F.Paste"
+       ],
+       "roundrect_rratio": 0.15
+      },
+      {
+       "number": "SH",
+       "type": "smd",
+       "shape": "custom",
+       "size": [
+        0.4,
+        0.4
+       ],
+       "at": [
+        -4.0,
+        -0.9,
+        0.0
+       ],
+       "pos": [
+        -4.0,
+        -0.9
+       ],
+       "angle": 0.0,
+       "drill": null,
+       "layers": [
+        "F.Cu",
+        "F.Mask",
+        "F.Paste"
+       ],
+       "roundrect_rratio": null
+      },
+      {
+       "number": "SH",
+       "type": "smd",
+       "shape": "custom",
+       "size": [
+        0.4,
+        0.4
+       ],
+       "at": [
+        4.0,
+        -0.9,
+        0.0
+       ],
+       "pos": [
+        4.0,
+        -0.9
+       ],
+       "angle": 0.0,
+       "drill": null,
+       "layers": [
+        "F.Cu",
+        "F.Mask",
+        "F.Paste"
+       ],
+       "roundrect_rratio": null
+      }
+     ],
+     "pad_extent": [
+      -4.2005,
+      -1.1005,
+      4.2005,
+      1.9
+     ],
+     "courtyard_bbox": [
+      -4.525,
+      -2.2,
+      4.525,
+      2.2
+     ],
+     "courtyard_size": [
+      9.05,
+      4.4
+     ],
+     "layers": [
+      "B.Mask",
+      "B.Cu",
+      "F.Paste",
+      "F.Mask",
+      "F.Cu",
+      "F.SilkS",
+      "F.Fab",
+      "F.CrtYd"
+     ],
+     "has_courtyard": true,
+     "has_fab": true,
+     "has_silk": true,
+     "reference_on_silk": true,
+     "reference_on_fab": true,
+     "attr": [
+      "smd"
+     ],
+     "pin1": {
+      "pad1_exists": true,
+      "pad1_pos": [
+       2.1,
+       1.3
+      ],
+      "pad1_shape_distinct": false,
+      "silk_marker_near_pad1": true,
+      "fab_marker_near_pad1": false
+     },
+     "models": [
+      "${KICAD_LIBS_DIR}/lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-RA.step"
+     ],
+     "zones": 0,
+     "texts": [
+      {
+       "text": "REF**",
+       "layer": "F.SilkS",
+       "hidden": false
+      },
+      {
+       "text": "SW_SPST_Same-Sky_TS32_with-boss",
+       "layer": "F.Fab",
+       "hidden": false
+      },
+      {
+       "text": "",
+       "layer": "F.Fab",
+       "hidden": true
+      },
+      {
+       "text": "",
+       "layer": "F.Fab",
+       "hidden": true
+      },
+      {
+       "text": "${REFERENCE}",
+       "layer": "F.Fab",
+       "hidden": false
+      }
+     ]
+    }
+   },
+   "renders": {
+    "head": {
+     "svg": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head.svg",
+     "png": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head.png",
+     "layers": {
+      "B.Mask": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head_B.Mask.svg",
+      "F.Paste": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head_F.Paste.svg",
+      "F.Mask": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head_F.Mask.svg",
+      "F.Cu": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head_F.Cu.svg",
+      "F.SilkS": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head_F.SilkS.svg",
+      "F.Fab": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head_F.Fab.svg",
+      "F.CrtYd": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head_F.CrtYd.svg"
+     }
+    },
+    "base": {
+     "svg": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base.svg",
+     "png": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base.png",
+     "layers": {
+      "B.Mask": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base_B.Mask.svg",
+      "F.Paste": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base_F.Paste.svg",
+      "F.Mask": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base_F.Mask.svg",
+      "F.Cu": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base_F.Cu.svg",
+      "F.SilkS": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base_F.SilkS.svg",
+      "F.Fab": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base_F.Fab.svg",
+      "F.CrtYd": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base_F.CrtYd.svg"
+     }
+    }
+   },
+   "diff_png": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/diff.png",
+   "glb": {
+    "head": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head.glb",
+    "base": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base.glb"
+   },
+   "text_diff": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/diff.patch",
+   "source": {
+    "head": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head.kicad_mod",
+    "base": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base.kicad_mod"
+   },
+   "warnings": [],
+   "view": {
+    "viewbox": [
+     -16.5,
+     -3.2,
+     16.5,
+     5.0
+    ],
+    "px_per_mm": 48.4848,
+    "units": "mm",
+    "y_axis": "down"
+   },
+   "geom": {
+    "head": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head_geom.json",
+    "base": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base_geom.json"
+   },
+   "diff_stats": {
+    "added_px": 0,
+    "removed_px": 0,
+    "changed_px": 0
+   },
+   "related_symbols": [],
+   "model3d_by_side": {
+    "head": [
+     {
+      "path_raw": "${KICAD_LIBS_DIR}/lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-260-RA-SMT-TR.STEP",
+      "resolved": "lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-260-RA-SMT-TR.STEP",
+      "exists": true,
+      "changed": true,
+      "offset": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "scale": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "rotate": [
+       -90.0,
+       0.0,
+       -180.0
+      ],
+      "hide": false,
+      "file": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/model_1.step",
+      "side": "head"
+     }
+    ],
+    "base": [
+     {
+      "path_raw": "${KICAD_LIBS_DIR}/lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-RA.step",
+      "resolved": "lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-RA.step",
+      "exists": true,
+      "changed": true,
+      "offset": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "scale": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "rotate": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "hide": false,
+      "file": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/model_2.step",
+      "side": "base"
+     }
+    ]
+   },
+   "preview_3d": {
+    "head": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/head_3d.png",
+    "base": "items/footprint__Custom_Button_Switch_SMD__SW_SPST_Same-Sky_TS32_with-boss/base_3d.png"
+   }
+  }
+ ]
+}
