@@ -31,4 +31,4 @@ in all three files). Setup, the security model, the optional `CR_*` repository v
 
 | File | Source |
 |---|---|
-| `lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-RA.step` | Drawn by us from the maker's datasheet ([Same Sky TS32](https://www.sameskydevices.com/product/resource/ts32.pdf), 12/09/2024, page 3) |
+| `lib_3d/Custom_Button_Switch_SMD/TS32-7-35-BK-B-260-RA-SMT-TR.STEP` | Drawn by us from the maker's datasheet ([Same Sky TS32](https://www.sameskydevices.com/product/resource/ts32.pdf), 12/09/2024, page 3) |
