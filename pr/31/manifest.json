@@ -1,0 +1,1599 @@
+{
+ "schema": 1,
+ "repo": "PantsForBirds/kicad-libs",
+ "pr": 31,
+ "base_sha": "2e129e3cb02e6dab82e520fe4f60e7cb2f02056b",
+ "base_ref_sha": "2e129e3cb02e6dab82e520fe4f60e7cb2f02056b",
+ "head_sha": "b7311cb2c004eda3fe30be98cb62b397ea172f85",
+ "generated_at": "2026-12-29T12:01:02+00:00",
+ "kicad_version": "10.0",
+ "generator": "kipr library render (built-in SVG renderer)",
+ "changed_3d_files": [],
+ "unreferenced_changed_3d_files": [],
+ "reencoded_files": [],
+ "fonts": null,
+ "items": [
+  {
+   "id": "symbol:Custom_Audio:TLV320DAC3100",
+   "slug": "symbol__Custom_Audio__TLV320DAC3100",
+   "kind": "symbol",
+   "library": "Custom_Audio",
+   "name": "TLV320DAC3100",
+   "status": "added",
+   "path": "lib_sch/Custom_Audio.kicad_sym",
+   "line_range": {
+    "head": [
+     267,
+     965
+    ],
+    "base": null
+   },
+   "properties": {
+    "head": {
+     "Reference": "U",
+     "Value": "TLV320DAC3100",
+     "Footprint": "Package_DFN_QFN:Texas_RHB0032E_VQFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm",
+     "Datasheet": "https://www.ti.com/lit/ds/symlink/tlv320dac3100.pdf",
+     "Description": "Low-Power Stereo Audio DAC with Audio Processing and Mono Class-D Speaker Amplifier, I2S, I2C, VQFN-32",
+     "ki_keywords": "audio dac 2ch 192kHz headphone speaker class-d amplifier",
+     "ki_fp_filters": "Texas*RHB0032E*VQFN*1EP*5x5mm*P0.5mm*"
+    },
+    "base": null
+   },
+   "datasheet": {
+    "url": "https://www.ti.com/lit/ds/symlink/tlv320dac3100.pdf",
+    "local": null,
+    "file": null
+   },
+   "model3d": [],
+   "stats": {
+    "head": {
+     "pin_count": 33,
+     "unique_pin_numbers": 33,
+     "duplicate_pin_numbers": [],
+     "units": 1,
+     "unit_names": {},
+     "has_demorgan": false,
+     "power_symbol": false,
+     "extends": null,
+     "pin_types": {
+      "power_in": 10,
+      "no_connect": 2,
+      "input": 7,
+      "bidirectional": 4,
+      "power_out": 1,
+      "output": 4,
+      "passive": 5
+     },
+     "hidden_pins": 6,
+     "pins": [
+      {
+       "number": "1",
+       "name": "IOVSS",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -7.62,
+        -25.4
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "2",
+       "name": "IOVDD",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -7.62,
+        25.4
+       ],
+       "angle": 270.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "3",
+       "name": "DVDD",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -5.08,
+        25.4
+       ],
+       "angle": 270.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "4",
+       "name": "NC",
+       "type": "no_connect",
+       "shape": "line",
+       "unit": 1,
+       "hidden": true,
+       "pos": [
+        17.78,
+        10.16
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "5",
+       "name": "DIN",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -20.32,
+        0.0
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "6",
+       "name": "WCLK",
+       "type": "bidirectional",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -20.32,
+        -2.54
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "7",
+       "name": "BCLK",
+       "type": "bidirectional",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -20.32,
+        -5.08
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "8",
+       "name": "MCLK",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -20.32,
+        7.62
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "9",
+       "name": "SDA",
+       "type": "bidirectional",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -20.32,
+        -10.16
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "10",
+       "name": "SCL",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -20.32,
+        -12.7
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "11",
+       "name": "VOL/MICDET",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        20.32,
+        2.54
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "12",
+       "name": "MICBIAS",
+       "type": "power_out",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        20.32,
+        -5.08
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "13",
+       "name": "AIN1",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        20.32,
+        0.0
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "14",
+       "name": "AIN2",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        20.32,
+        -2.54
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "15",
+       "name": "NC",
+       "type": "no_connect",
+       "shape": "line",
+       "unit": 1,
+       "hidden": true,
+       "pos": [
+        17.78,
+        7.62
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "16",
+       "name": "AVSS",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        0.0,
+        -25.4
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "17",
+       "name": "AVDD",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        0.0,
+        25.4
+       ],
+       "angle": 270.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "18",
+       "name": "DVSS",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -5.08,
+        -25.4
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "19",
+       "name": "SPKM",
+       "type": "output",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        20.32,
+        17.78
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "20",
+       "name": "SPKVSS",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        7.62,
+        -25.4
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "21",
+       "name": "SPKVDD",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        7.62,
+        25.4
+       ],
+       "angle": 270.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "22",
+       "name": "SPKP",
+       "type": "output",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        20.32,
+        20.32
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "23",
+       "name": "SPKM",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": true,
+       "pos": [
+        20.32,
+        17.78
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "24",
+       "name": "SPKVDD",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": true,
+       "pos": [
+        7.62,
+        25.4
+       ],
+       "angle": 270.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "25",
+       "name": "SPKVSS",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": true,
+       "pos": [
+        7.62,
+        -25.4
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "26",
+       "name": "SPKP",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": true,
+       "pos": [
+        20.32,
+        20.32
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "27",
+       "name": "HPL",
+       "type": "output",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        20.32,
+        -15.24
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "28",
+       "name": "HPVDD",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        2.54,
+        25.4
+       ],
+       "angle": 270.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "29",
+       "name": "HPVSS",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        2.54,
+        -25.4
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "30",
+       "name": "HPR",
+       "type": "output",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        20.32,
+        -17.78
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "31",
+       "name": "~{RESET}",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -20.32,
+        -17.78
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "32",
+       "name": "GPIO1",
+       "type": "bidirectional",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -20.32,
+        17.78
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "33",
+       "name": "EP",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        10.16,
+        -25.4
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      }
+     ],
+     "pin_names_hidden": false,
+     "pin_numbers_hidden": false
+    },
+    "base": null
+   },
+   "renders": {
+    "head": {
+     "svg": "items/symbol__Custom_Audio__TLV320DAC3100/head.svg",
+     "png": "items/symbol__Custom_Audio__TLV320DAC3100/head.png",
+     "layers": {}
+    },
+    "base": null
+   },
+   "diff_png": null,
+   "glb": {
+    "head": null,
+    "base": null
+   },
+   "text_diff": "items/symbol__Custom_Audio__TLV320DAC3100/diff.patch",
+   "source": {
+    "head": "items/symbol__Custom_Audio__TLV320DAC3100/head.kicad_sym",
+    "base": null
+   },
+   "warnings": [],
+   "view": {
+    "viewbox": [
+     -23.19,
+     -28.27,
+     29.24,
+     28.27
+    ],
+    "px_per_mm": 28.2985,
+    "units": "mm",
+    "y_axis": "down",
+    "unit_offsets": {
+     "1": 0.0
+    }
+   },
+   "footprint_ref": "Package_DFN_QFN:Texas_RHB0032E_VQFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm"
+  },
+  {
+   "id": "symbol:Custom_Connector_Audio:Jack_3.5mm_Same-Sky_SJ-3566AN",
+   "slug": "symbol__Custom_Connector_Audio__Jack_3.5mm_Same-Sky_SJ-3566AN",
+   "kind": "symbol",
+   "library": "Custom_Connector_Audio",
+   "name": "Jack_3.5mm_Same-Sky_SJ-3566AN",
+   "status": "added",
+   "path": "lib_sch/Custom_Connector_Audio.kicad_sym",
+   "line_range": {
+    "head": [
+     5,
+     354
+    ],
+    "base": null
+   },
+   "properties": {
+    "head": {
+     "Reference": "J",
+     "Value": "Jack_3.5mm_Same-Sky_SJ-3566AN",
+     "Footprint": "",
+     "Datasheet": "https://www.sameskydevices.com/product/resource/sj-356xn.pdf",
+     "Description": "3.5mm Stereo Audio Jack, 3 Poles (TRS), with isolated SPDT switch (4-5 closed without a plug, 5-6 closed with a plug), right angle, THT",
+     "ki_keywords": "audio jack receptacle stereo headphones phones TRS connector detect",
+     "ki_fp_filters": "*SJ*3566AN*"
+    },
+    "base": null
+   },
+   "datasheet": {
+    "url": "https://www.sameskydevices.com/product/resource/sj-356xn.pdf",
+    "local": null,
+    "file": null
+   },
+   "model3d": [],
+   "stats": {
+    "head": {
+     "pin_count": 6,
+     "unique_pin_numbers": 6,
+     "duplicate_pin_numbers": [],
+     "units": 1,
+     "unit_names": {},
+     "has_demorgan": false,
+     "power_symbol": false,
+     "extends": null,
+     "pin_types": {
+      "passive": 6
+     },
+     "hidden_pins": 0,
+     "pins": [
+      {
+       "number": "1",
+       "name": "SLEEVE",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        5.08,
+        2.54
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "2",
+       "name": "TIP",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        5.08,
+        7.62
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "3",
+       "name": "RING",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        5.08,
+        5.08
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "4",
+       "name": "NC",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -7.62,
+        -2.54
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "5",
+       "name": "COM",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -7.62,
+        -5.08
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "6",
+       "name": "NO",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -7.62,
+        -7.62
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      }
+     ],
+     "pin_names_hidden": true,
+     "pin_numbers_hidden": false
+    },
+    "base": null
+   },
+   "renders": {
+    "head": {
+     "svg": "items/symbol__Custom_Connector_Audio__Jack_3.5mm_Same-Sky_SJ-3566AN/head.svg",
+     "png": "items/symbol__Custom_Connector_Audio__Jack_3.5mm_Same-Sky_SJ-3566AN/head.png",
+     "layers": {}
+    },
+    "base": null
+   },
+   "diff_png": null,
+   "glb": {
+    "head": null,
+    "base": null
+   },
+   "text_diff": "items/symbol__Custom_Connector_Audio__Jack_3.5mm_Same-Sky_SJ-3566AN/diff.patch",
+   "source": {
+    "head": "items/symbol__Custom_Connector_Audio__Jack_3.5mm_Same-Sky_SJ-3566AN/head.kicad_sym",
+    "base": null
+   },
+   "warnings": [],
+   "view": {
+    "viewbox": [
+     -20.2565,
+     -16.8275,
+     20.2565,
+     12.1285
+    ],
+    "px_per_mm": 39.4935,
+    "units": "mm",
+    "y_axis": "down",
+    "unit_offsets": {
+     "1": 0.0
+    }
+   }
+  },
+  {
+   "id": "symbol:Custom_Driver_LED:TPS61169DCK",
+   "slug": "symbol__Custom_Driver_LED__TPS61169DCK",
+   "kind": "symbol",
+   "library": "Custom_Driver_LED",
+   "name": "TPS61169DCK",
+   "status": "added",
+   "path": "lib_sch/Custom_Driver_LED.kicad_sym",
+   "line_range": {
+    "head": [
+     5,
+     193
+    ],
+    "base": null
+   },
+   "properties": {
+    "head": {
+     "Reference": "U",
+     "Value": "TPS61169DCK",
+     "Footprint": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
+     "Datasheet": "https://www.ti.com/lit/ds/symlink/tps61169.pdf",
+     "Description": "White LED Driver, Boost Converter, 2.7-5.5V input, up to 38V LED string, integrated 40V 1.8A switch, PWM dimming, SC-70-5",
+     "ki_keywords": "LED-backlight-display-driver PWM boost",
+     "ki_fp_filters": "SOT?353*"
+    },
+    "base": null
+   },
+   "datasheet": {
+    "url": "https://www.ti.com/lit/ds/symlink/tps61169.pdf",
+    "local": null,
+    "file": null
+   },
+   "model3d": [],
+   "stats": {
+    "head": {
+     "pin_count": 5,
+     "unique_pin_numbers": 5,
+     "duplicate_pin_numbers": [],
+     "units": 1,
+     "unit_names": {},
+     "has_demorgan": false,
+     "power_symbol": false,
+     "extends": null,
+     "pin_types": {
+      "power_out": 1,
+      "power_in": 2,
+      "input": 2
+     },
+     "hidden_pins": 0,
+     "pins": [
+      {
+       "number": "1",
+       "name": "SW",
+       "type": "power_out",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        10.16,
+        2.54
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "2",
+       "name": "GND",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        0.0,
+        -7.62
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "3",
+       "name": "FB",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        10.16,
+        -2.54
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "4",
+       "name": "CTRL",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -10.16,
+        -2.54
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "5",
+       "name": "VIN",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -10.16,
+        2.54
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      }
+     ],
+     "pin_names_hidden": false,
+     "pin_numbers_hidden": false
+    },
+    "base": null
+   },
+   "renders": {
+    "head": {
+     "svg": "items/symbol__Custom_Driver_LED__TPS61169DCK/head.svg",
+     "png": "items/symbol__Custom_Driver_LED__TPS61169DCK/head.png",
+     "layers": {}
+    },
+    "base": null
+   },
+   "diff_png": null,
+   "glb": {
+    "head": null,
+    "base": null
+   },
+   "text_diff": "items/symbol__Custom_Driver_LED__TPS61169DCK/diff.patch",
+   "source": {
+    "head": "items/symbol__Custom_Driver_LED__TPS61169DCK/head.kicad_sym",
+    "base": null
+   },
+   "warnings": [],
+   "view": {
+    "viewbox": [
+     -11.8085,
+     -8.7145,
+     17.8585,
+     9.2685
+    ],
+    "px_per_mm": 53.932,
+    "units": "mm",
+    "y_axis": "down",
+    "unit_offsets": {
+     "1": 0.0
+    }
+   },
+   "footprint_ref": "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+  },
+  {
+   "id": "symbol:Custom_Memory_Flash:W25Q256JVE",
+   "slug": "symbol__Custom_Memory_Flash__W25Q256JVE",
+   "kind": "symbol",
+   "library": "Custom_Memory_Flash",
+   "name": "W25Q256JVE",
+   "status": "added",
+   "path": "lib_sch/Custom_Memory_Flash.kicad_sym",
+   "line_range": {
+    "head": [
+     5,
+     264
+    ],
+    "base": null
+   },
+   "properties": {
+    "head": {
+     "Reference": "U",
+     "Value": "W25Q256JVE",
+     "Footprint": "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm",
+     "Datasheet": "https://www.winbond.com/resource-files/w25q256jv%20spi%20revg%2008032017.pdf",
+     "Description": "256Mbit / 32MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, WSON-8",
+     "ki_keywords": "flash memory SPI QPI",
+     "ki_fp_filters": "WSON*1EP*8x6mm*P1.27mm*"
+    },
+    "base": null
+   },
+   "datasheet": {
+    "url": "https://www.winbond.com/resource-files/w25q256jv%20spi%20revg%2008032017.pdf",
+    "local": null,
+    "file": null
+   },
+   "model3d": [],
+   "stats": {
+    "head": {
+     "pin_count": 9,
+     "unique_pin_numbers": 9,
+     "duplicate_pin_numbers": [],
+     "units": 1,
+     "unit_names": {},
+     "has_demorgan": false,
+     "power_symbol": false,
+     "extends": null,
+     "pin_types": {
+      "input": 2,
+      "bidirectional": 4,
+      "power_in": 2,
+      "passive": 1
+     },
+     "hidden_pins": 0,
+     "pins": [
+      {
+       "number": "1",
+       "name": "~{CS}",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -10.16,
+        7.62
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "2",
+       "name": "DO/IO_{1}",
+       "type": "bidirectional",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -10.16,
+        0.0
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "3",
+       "name": "~{WP}/IO_{2}",
+       "type": "bidirectional",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -10.16,
+        -2.54
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "4",
+       "name": "GND",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        0.0,
+        -15.24
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "5",
+       "name": "DI/IO_{0}",
+       "type": "bidirectional",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -10.16,
+        2.54
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "6",
+       "name": "CLK",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -10.16,
+        5.08
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "7",
+       "name": "~{HOLD}/~{RESET}/IO_{3}",
+       "type": "bidirectional",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -10.16,
+        -5.08
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "8",
+       "name": "VCC",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        0.0,
+        15.24
+       ],
+       "angle": 270.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "9",
+       "name": "EP",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        2.54,
+        -15.24
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      }
+     ],
+     "pin_names_hidden": false,
+     "pin_numbers_hidden": false
+    },
+    "base": null
+   },
+   "renders": {
+    "head": {
+     "svg": "items/symbol__Custom_Memory_Flash__W25Q256JVE/head.svg",
+     "png": "items/symbol__Custom_Memory_Flash__W25Q256JVE/head.png",
+     "layers": {}
+    },
+    "base": null
+   },
+   "diff_png": null,
+   "glb": {
+    "head": null,
+    "base": null
+   },
+   "text_diff": "items/symbol__Custom_Memory_Flash__W25Q256JVE/diff.patch",
+   "source": {
+    "head": "items/symbol__Custom_Memory_Flash__W25Q256JVE/head.kicad_sym",
+    "base": null
+   },
+   "warnings": [],
+   "view": {
+    "viewbox": [
+     -12.2784,
+     -17.3584,
+     27.7264,
+     17.3584
+    ],
+    "px_per_mm": 39.9952,
+    "units": "mm",
+    "y_axis": "down",
+    "unit_offsets": {
+     "1": 0.0
+    }
+   },
+   "footprint_ref": "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm"
+  },
+  {
+   "id": "symbol:Custom_Sensor_Pressure:BMP384",
+   "slug": "symbol__Custom_Sensor_Pressure__BMP384",
+   "kind": "symbol",
+   "library": "Custom_Sensor_Pressure",
+   "name": "BMP384",
+   "status": "added",
+   "path": "lib_sch/Custom_Sensor_Pressure.kicad_sym",
+   "line_range": {
+    "head": [
+     233,
+     497
+    ],
+    "base": null
+   },
+   "properties": {
+    "head": {
+     "Reference": "U",
+     "Value": "BMP384",
+     "Footprint": "",
+     "Datasheet": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp384-ds003.pdf",
+     "Description": "Absolute Barometric Pressure Sensor, 300-1250 hPa, gel-filled, I2C, SPI, LGA-10",
+     "ki_keywords": "I2C SPI pressure temperature sensor barometer",
+     "ki_fp_filters": "*LGA*10*2x2mm*P0.5mm* *BMP384*"
+    },
+    "base": null
+   },
+   "datasheet": {
+    "url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp384-ds003.pdf",
+    "local": null,
+    "file": null
+   },
+   "model3d": [],
+   "stats": {
+    "head": {
+     "pin_count": 10,
+     "unique_pin_numbers": 10,
+     "duplicate_pin_numbers": [],
+     "units": 1,
+     "unit_names": {},
+     "has_demorgan": false,
+     "power_symbol": false,
+     "extends": null,
+     "pin_types": {
+      "input": 2,
+      "bidirectional": 2,
+      "output": 1,
+      "power_in": 3,
+      "passive": 2
+     },
+     "hidden_pins": 2,
+     "pins": [
+      {
+       "number": "1",
+       "name": "VDDIO",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        0.0,
+        10.16
+       ],
+       "angle": 270.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "2",
+       "name": "SCK",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -12.7,
+        5.08
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "3",
+       "name": "VSS",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        0.0,
+        -10.16
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "4",
+       "name": "SDI",
+       "type": "bidirectional",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -12.7,
+        2.54
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "5",
+       "name": "SDO",
+       "type": "bidirectional",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -12.7,
+        0.0
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "6",
+       "name": "CSB",
+       "type": "input",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -12.7,
+        -5.08
+       ],
+       "angle": 0.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "7",
+       "name": "INT",
+       "type": "output",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        12.7,
+        5.08
+       ],
+       "angle": 180.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "8",
+       "name": "VSS",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": true,
+       "pos": [
+        0.0,
+        -10.16
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "9",
+       "name": "VSS",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": true,
+       "pos": [
+        0.0,
+        -10.16
+       ],
+       "angle": 90.0,
+       "length": 2.54,
+       "alternates": []
+      },
+      {
+       "number": "10",
+       "name": "VDD",
+       "type": "power_in",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        2.54,
+        10.16
+       ],
+       "angle": 270.0,
+       "length": 2.54,
+       "alternates": []
+      }
+     ],
+     "pin_names_hidden": false,
+     "pin_numbers_hidden": false
+    },
+    "base": null
+   },
+   "renders": {
+    "head": {
+     "svg": "items/symbol__Custom_Sensor_Pressure__BMP384/head.svg",
+     "png": "items/symbol__Custom_Sensor_Pressure__BMP384/head.png",
+     "layers": {}
+    },
+    "base": null
+   },
+   "diff_png": null,
+   "glb": {
+    "head": null,
+    "base": null
+   },
+   "text_diff": "items/symbol__Custom_Sensor_Pressure__BMP384/diff.patch",
+   "source": {
+    "head": "items/symbol__Custom_Sensor_Pressure__BMP384/head.kicad_sym",
+    "base": null
+   },
+   "warnings": [],
+   "view": {
+    "viewbox": [
+     -14.3,
+     -11.76,
+     14.3,
+     11.76
+    ],
+    "px_per_mm": 55.9441,
+    "units": "mm",
+    "y_axis": "down",
+    "unit_offsets": {
+     "1": 0.0
+    }
+   }
+  },
+  {
+   "id": "symbol:Custom_Transformer:Bourns_SM-LP-5001",
+   "slug": "symbol__Custom_Transformer__Bourns_SM-LP-5001",
+   "kind": "symbol",
+   "library": "Custom_Transformer",
+   "name": "Bourns_SM-LP-5001",
+   "status": "added",
+   "path": "lib_sch/Custom_Transformer.kicad_sym",
+   "line_range": {
+    "head": [
+     6618,
+     7037
+    ],
+    "base": null
+   },
+   "properties": {
+    "head": {
+     "Reference": "T",
+     "Value": "Bourns_SM-LP-5001",
+     "Footprint": "",
+     "Datasheet": "https://www.bourns.com/docs/Product-Datasheets/SMLP5001.pdf",
+     "Description": "600 Ohm line matching transformer, 1:1, 200 Hz to 4 kHz, 10 dBm, SMD",
+     "ki_keywords": "audio transformer isolation telecom modem line matching",
+     "ki_fp_filters": "*SM*LP*5001*"
+    },
+    "base": null
+   },
+   "datasheet": {
+    "url": "https://www.bourns.com/docs/Product-Datasheets/SMLP5001.pdf",
+    "local": null,
+    "file": null
+   },
+   "model3d": [],
+   "stats": {
+    "head": {
+     "pin_count": 6,
+     "unique_pin_numbers": 6,
+     "duplicate_pin_numbers": [],
+     "units": 1,
+     "unit_names": {},
+     "has_demorgan": false,
+     "power_symbol": false,
+     "extends": null,
+     "pin_types": {
+      "passive": 4,
+      "no_connect": 2
+     },
+     "hidden_pins": 2,
+     "pins": [
+      {
+       "number": "1",
+       "name": "AA",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -10.16,
+        5.08
+       ],
+       "angle": 0.0,
+       "length": 7.62,
+       "alternates": []
+      },
+      {
+       "number": "2",
+       "name": "NC",
+       "type": "no_connect",
+       "shape": "line",
+       "unit": 1,
+       "hidden": true,
+       "pos": [
+        -10.16,
+        0.0
+       ],
+       "angle": 0.0,
+       "length": 7.62,
+       "alternates": []
+      },
+      {
+       "number": "3",
+       "name": "AB",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        -10.16,
+        -5.08
+       ],
+       "angle": 0.0,
+       "length": 7.62,
+       "alternates": []
+      },
+      {
+       "number": "4",
+       "name": "SA",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        10.16,
+        -5.08
+       ],
+       "angle": 180.0,
+       "length": 7.62,
+       "alternates": []
+      },
+      {
+       "number": "5",
+       "name": "NC",
+       "type": "no_connect",
+       "shape": "line",
+       "unit": 1,
+       "hidden": true,
+       "pos": [
+        10.16,
+        0.0
+       ],
+       "angle": 180.0,
+       "length": 7.62,
+       "alternates": []
+      },
+      {
+       "number": "6",
+       "name": "SB",
+       "type": "passive",
+       "shape": "line",
+       "unit": 1,
+       "hidden": false,
+       "pos": [
+        10.16,
+        5.08
+       ],
+       "angle": 180.0,
+       "length": 7.62,
+       "alternates": []
+      }
+     ],
+     "pin_names_hidden": true,
+     "pin_numbers_hidden": false
+    },
+    "base": null
+   },
+   "renders": {
+    "head": {
+     "svg": "items/symbol__Custom_Transformer__Bourns_SM-LP-5001/head.svg",
+     "png": "items/symbol__Custom_Transformer__Bourns_SM-LP-5001/head.png",
+     "layers": {}
+    },
+    "base": null
+   },
+   "diff_png": null,
+   "glb": {
+    "head": null,
+    "base": null
+   },
+   "text_diff": "items/symbol__Custom_Transformer__Bourns_SM-LP-5001/diff.patch",
+   "source": {
+    "head": "items/symbol__Custom_Transformer__Bourns_SM-LP-5001/head.kicad_sym",
+    "base": null
+   },
+   "warnings": [],
+   "view": {
+    "viewbox": [
+     -12.065,
+     -9.906,
+     12.065,
+     9.906
+    ],
+    "px_per_mm": 66.3075,
+    "units": "mm",
+    "y_axis": "down",
+    "unit_offsets": {
+     "1": 0.0
+    }
+   }
+  }
+ ]
+}

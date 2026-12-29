@@ -1,0 +1,353 @@
+--- /dev/null
++++ b/lib_sch/Custom_Connector_Audio.kicad_sym
+@@ -0,0 +5,350 @@
++	(symbol "Jack_3.5mm_Same-Sky_SJ-3566AN"
++		(pin_names
++			(offset 1.016)
++			(hide yes)
++		)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(duplicate_pin_numbers_are_jumpers no)
++		(property "Reference" "J"
++			(at 0 13.97 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Value" "Jack_3.5mm_Same-Sky_SJ-3566AN"
++			(at 0 11.43 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Footprint" ""
++			(at 0 0 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(hide yes)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "https://www.sameskydevices.com/product/resource/sj-356xn.pdf"
++			(at 0 0 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(hide yes)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Description" "3.5mm Stereo Audio Jack, 3 Poles (TRS), with isolated SPDT switch (4-5 closed without a plug, 5-6 closed with a plug), right angle, THT"
++			(at 0 0 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(hide yes)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "ki_keywords" "audio jack receptacle stereo headphones phones TRS connector detect"
++			(at 0 0 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(hide yes)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "ki_fp_filters" "*SJ*3566AN*"
++			(at 0 0 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(hide yes)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(symbol "Jack_3.5mm_Same-Sky_SJ-3566AN_0_1"
++			(rectangle
++				(start -5.08 10.16)
++				(end -6.35 7.62)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type outline)
++				)
++			)
++			(polyline
++				(pts
++					(xy -5.08 -2.54) (xy -3.81 -2.54)
++				)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type none)
++				)
++			)
++			(polyline
++				(pts
++					(xy -5.08 -5.08) (xy -0.254 -5.08)
++				)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type none)
++				)
++			)
++			(polyline
++				(pts
++					(xy -5.08 -7.62) (xy -3.81 -7.62)
++				)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type none)
++				)
++			)
++			(circle
++				(center -3.556 -2.54)
++				(radius 0.254)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type none)
++				)
++			)
++			(circle
++				(center -3.556 -7.62)
++				(radius 0.254)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type none)
++				)
++			)
++			(polyline
++				(pts
++					(xy -1.905 7.62) (xy -1.27 8.255) (xy -0.635 7.62) (xy -0.635 5.08) (xy 2.54 5.08)
++				)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type none)
++				)
++			)
++			(polyline
++				(pts
++					(xy -1.27 1.905) (xy -1.27 -4.064)
++				)
++				(stroke
++					(width 0)
++					(type dash)
++				)
++				(fill
++					(type none)
++				)
++			)
++			(polyline
++				(pts
++					(xy -0.127 -4.826) (xy -3.556 -2.794)
++				)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type none)
++				)
++			)
++			(polyline
++				(pts
++					(xy 0 7.62) (xy 0.635 8.255) (xy 1.27 7.62) (xy 2.54 7.62)
++				)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type none)
++				)
++			)
++			(circle
++				(center 0 -5.08)
++				(radius 0.254)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type none)
++				)
++			)
++			(rectangle
++				(start 2.54 10.16)
++				(end -5.08 -10.16)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type background)
++				)
++			)
++			(polyline
++				(pts
++					(xy 2.54 2.54) (xy -2.54 2.54) (xy -2.54 7.62) (xy -3.175 8.255) (xy -3.81 7.62)
++				)
++				(stroke
++					(width 0.254)
++					(type default)
++				)
++				(fill
++					(type none)
++				)
++			)
++		)
++		(symbol "Jack_3.5mm_Same-Sky_SJ-3566AN_1_1"
++			(pin passive line
++				(at 5.08 2.54 180)
++				(length 2.54)
++				(name "SLEEVE"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++				(number "1"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++			)
++			(pin passive line
++				(at 5.08 7.62 180)
++				(length 2.54)
++				(name "TIP"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++				(number "2"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++			)
++			(pin passive line
++				(at 5.08 5.08 180)
++				(length 2.54)
++				(name "RING"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++				(number "3"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++			)
++			(pin passive line
++				(at -7.62 -2.54 0)
++				(length 2.54)
++				(name "NC"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++				(number "4"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++			)
++			(pin passive line
++				(at -7.62 -5.08 0)
++				(length 2.54)
++				(name "COM"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++				(number "5"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++			)
++			(pin passive line
++				(at -7.62 -7.62 0)
++				(length 2.54)
++				(name "NO"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++				(number "6"
++					(effects
++						(font
++							(size 1.27 1.27)
++						)
++					)
++				)
++			)
++		)
++		(embedded_fonts no)
++	)

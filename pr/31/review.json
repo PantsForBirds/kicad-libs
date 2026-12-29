@@ -1,0 +1,301 @@
+{
+ "schema": 1,
+ "generator": "deterministic checks + KLC",
+ "generated_at": "2026-12-29T12:01:57+00:00",
+ "summary_markdown": "Reviewed **6** item(s): 0 fail, 2 warn, 4 pass.",
+ "items": {
+  "symbol:Custom_Audio:TLV320DAC3100": {
+   "verdict": "warn",
+   "summary": "Deterministic checks: 0 error(s), 1 warning(s), 1 info. ",
+   "datasheet_used": "https://www.ti.com/lit/ds/symlink/tlv320dac3100.pdf",
+   "findings": [
+    {
+     "severity": "warning",
+     "category": "klc",
+     "message": "KLC S4.2: For a power converter symbol, positive power pins should be placed at left of symbol; - This symbol has power input and output pins, so it is assumed to be a power converter. If this symbol not a power converter, you can ignore this error.; - Pin DVDD (3) @ (-200,1000); For a power converter symbol, positive power pins should be placed at left of symbol; - This symbol has power input and output pins, so it is assumed to be a power converter. If this symbol not a power converter, you can ignore this error.; - Pin AVDD (17) @ (0,1000) ([S4.2](https://klc.kicad.org/symbol/s4/s4.2/))",
+     "line": null,
+     "path": "lib_sch/Custom_Audio.kicad_sym"
+    },
+    {
+     "severity": "info",
+     "category": "klc",
+     "message": "KLC S4.3: Found legacy pin-stack, please convert it to a native pin-stack Pin SPKM (19) @ (800,700); Found legacy pin-stack, please convert it to a native pin-stack Pin SPKVSS (20) @ (300,-1000); Found legacy pin-stack, please convert it to a native pin-stack Pin SPKVDD (21) @ (300,1000); Found legacy pin-stack, please convert it to a native pin-stack Pin SPKP (22) @ (800,800) ([S4.3](https://klc.kicad.org/symbol/s4/s4.3/))",
+     "line": null,
+     "path": "lib_sch/Custom_Audio.kicad_sym"
+    }
+   ],
+   "checks": [
+    {
+     "name": "Datasheet property filled",
+     "result": "pass",
+     "detail": "https://www.ti.com/lit/ds/symlink/tlv320dac3100.pdf"
+    },
+    {
+     "name": "Default footprint / footprint filter set",
+     "result": "pass",
+     "detail": "Package_DFN_QFN:Texas_RHB0032E_VQFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm"
+    },
+    {
+     "name": "Symbol has pins",
+     "result": "pass",
+     "detail": "33 pins"
+    },
+    {
+     "name": "Pins on 100 mil grid",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "name": "KiCad KLC checker (kicad-library-utils)",
+     "result": "fail",
+     "detail": "2 violation(s)"
+    }
+   ],
+   "klc": {
+    "status": "ok",
+    "attempts": 1
+   }
+  },
+  "symbol:Custom_Connector_Audio:Jack_3.5mm_Same-Sky_SJ-3566AN": {
+   "verdict": "warn",
+   "summary": "Deterministic checks: 0 error(s), 1 warning(s), 2 info. ",
+   "datasheet_used": "https://www.sameskydevices.com/product/resource/sj-356xn.pdf",
+   "findings": [
+    {
+     "severity": "warning",
+     "category": "klc",
+     "message": "KLC S4.6: NC pins are not correct pin-type:; - Pin NC (4) @ (-300,-100) should be of type NOT CONNECTED, but is of type passive ([S4.6](https://klc.kicad.org/symbol/s4/s4.6/))",
+     "line": null,
+     "path": "lib_sch/Custom_Connector_Audio.kicad_sym"
+    },
+    {
+     "severity": "info",
+     "category": "klc",
+     "message": "KLC S4.6: NC pins are VISIBLE (should be INVISIBLE):; - Pin NC (4) @ (-300,-100) should be INVISIBLE ([S4.6](https://klc.kicad.org/symbol/s4/s4.6/))",
+     "line": null,
+     "path": "lib_sch/Custom_Connector_Audio.kicad_sym"
+    },
+    {
+     "severity": "info",
+     "category": "klc",
+     "message": "KLC S5.1: Symbol possibly missing default footprint; - Symbol has a single footprint filter string '*SJ*3566AN*' (i.e. it may be intended for a single default footprint only), but the footprint field is empty. ([S5.1](https://klc.kicad.org/symbol/s5/s5.1/))",
+     "line": null,
+     "path": "lib_sch/Custom_Connector_Audio.kicad_sym"
+    }
+   ],
+   "checks": [
+    {
+     "name": "Datasheet property filled",
+     "result": "pass",
+     "detail": "https://www.sameskydevices.com/product/resource/sj-356xn.pdf"
+    },
+    {
+     "name": "Default footprint / footprint filter set",
+     "result": "pass",
+     "detail": "*SJ*3566AN*"
+    },
+    {
+     "name": "Symbol has pins",
+     "result": "pass",
+     "detail": "6 pins"
+    },
+    {
+     "name": "Pins on 100 mil grid",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "name": "KiCad KLC checker (kicad-library-utils)",
+     "result": "fail",
+     "detail": "3 violation(s)"
+    }
+   ],
+   "klc": {
+    "status": "ok",
+    "attempts": 1
+   }
+  },
+  "symbol:Custom_Driver_LED:TPS61169DCK": {
+   "verdict": "pass",
+   "summary": "Deterministic checks: 0 error(s), 0 warning(s), 0 info. ",
+   "datasheet_used": "https://www.ti.com/lit/ds/symlink/tps61169.pdf",
+   "findings": [],
+   "checks": [
+    {
+     "name": "Datasheet property filled",
+     "result": "pass",
+     "detail": "https://www.ti.com/lit/ds/symlink/tps61169.pdf"
+    },
+    {
+     "name": "Default footprint / footprint filter set",
+     "result": "pass",
+     "detail": "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+    },
+    {
+     "name": "Symbol has pins",
+     "result": "pass",
+     "detail": "5 pins"
+    },
+    {
+     "name": "Pins on 100 mil grid",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "name": "KiCad KLC checker (kicad-library-utils)",
+     "result": "pass",
+     "detail": "0 violation(s)"
+    }
+   ],
+   "klc": {
+    "status": "ok",
+    "attempts": 1
+   }
+  },
+  "symbol:Custom_Memory_Flash:W25Q256JVE": {
+   "verdict": "pass",
+   "summary": "Deterministic checks: 0 error(s), 0 warning(s), 0 info. ",
+   "datasheet_used": "https://www.winbond.com/resource-files/w25q256jv%20spi%20revg%2008032017.pdf",
+   "findings": [],
+   "checks": [
+    {
+     "name": "Datasheet property filled",
+     "result": "pass",
+     "detail": "https://www.winbond.com/resource-files/w25q256jv%20spi%20revg%2008032017.pdf"
+    },
+    {
+     "name": "Default footprint / footprint filter set",
+     "result": "pass",
+     "detail": "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm"
+    },
+    {
+     "name": "Symbol has pins",
+     "result": "pass",
+     "detail": "9 pins"
+    },
+    {
+     "name": "Pins on 100 mil grid",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "name": "KiCad KLC checker (kicad-library-utils)",
+     "result": "pass",
+     "detail": "0 violation(s)"
+    }
+   ],
+   "klc": {
+    "status": "ok",
+    "attempts": 1
+   }
+  },
+  "symbol:Custom_Sensor_Pressure:BMP384": {
+   "verdict": "pass",
+   "summary": "Deterministic checks: 0 error(s), 0 warning(s), 2 info. ",
+   "datasheet_used": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp384-ds003.pdf",
+   "findings": [
+    {
+     "severity": "info",
+     "category": "klc",
+     "message": "KLC S4.3: Found legacy pin-stack, please convert it to a native pin-stack Pin VSS (3) @ (0,-400) ([S4.3](https://klc.kicad.org/symbol/s4/s4.3/))",
+     "line": 439,
+     "path": "lib_sch/Custom_Sensor_Pressure.kicad_sym"
+    },
+    {
+     "severity": "info",
+     "category": "klc",
+     "message": "KLC S4.4: Pin types should match pin function; - Pin SDI (4) @ (-500,100) is type bidirectional : suggested input; - Pin SDO (5) @ (-500,0) is type bidirectional : suggested output ([S4.4](https://klc.kicad.org/symbol/s4/s4.4/))",
+     "line": null,
+     "path": "lib_sch/Custom_Sensor_Pressure.kicad_sym"
+    }
+   ],
+   "checks": [
+    {
+     "name": "Datasheet property filled",
+     "result": "pass",
+     "detail": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp384-ds003.pdf"
+    },
+    {
+     "name": "Default footprint / footprint filter set",
+     "result": "pass",
+     "detail": "*LGA*10*2x2mm*P0.5mm* *BMP384*"
+    },
+    {
+     "name": "Symbol has pins",
+     "result": "pass",
+     "detail": "10 pins"
+    },
+    {
+     "name": "Pins on 100 mil grid",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "name": "KiCad KLC checker (kicad-library-utils)",
+     "result": "fail",
+     "detail": "2 violation(s); checked on a KiCad 10.0.9-upgraded copy (file version 20241209 → 20251024)"
+    }
+   ],
+   "klc": {
+    "status": "ok",
+    "attempts": 1,
+    "upgraded": {
+     "from": "20241209",
+     "to": "20251024",
+     "kicad": "10.0.9"
+    }
+   }
+  },
+  "symbol:Custom_Transformer:Bourns_SM-LP-5001": {
+   "verdict": "pass",
+   "summary": "Deterministic checks: 0 error(s), 0 warning(s), 1 info. ",
+   "datasheet_used": "https://www.bourns.com/docs/Product-Datasheets/SMLP5001.pdf",
+   "findings": [
+    {
+     "severity": "info",
+     "category": "klc",
+     "message": "KLC S5.1: Symbol possibly missing default footprint; - Symbol has a single footprint filter string '*SM*LP*5001*' (i.e. it may be intended for a single default footprint only), but the footprint field is empty. ([S5.1](https://klc.kicad.org/symbol/s5/s5.1/))",
+     "line": null,
+     "path": "lib_sch/Custom_Transformer.kicad_sym"
+    }
+   ],
+   "checks": [
+    {
+     "name": "Datasheet property filled",
+     "result": "pass",
+     "detail": "https://www.bourns.com/docs/Product-Datasheets/SMLP5001.pdf"
+    },
+    {
+     "name": "Default footprint / footprint filter set",
+     "result": "pass",
+     "detail": "*SM*LP*5001*"
+    },
+    {
+     "name": "Symbol has pins",
+     "result": "pass",
+     "detail": "6 pins"
+    },
+    {
+     "name": "Pins on 100 mil grid",
+     "result": "pass",
+     "detail": ""
+    },
+    {
+     "name": "KiCad KLC checker (kicad-library-utils)",
+     "result": "fail",
+     "detail": "1 violation(s); checked on a KiCad 10.0.9-upgraded copy (file version 20231120 → 20251024)"
+    }
+   ],
+   "klc": {
+    "status": "ok",
+    "attempts": 1,
+    "upgraded": {
+     "from": "20231120",
+     "to": "20251024",
+     "kicad": "10.0.9"
+    }
+   }
+  }
+ },
+ "pr_findings": []
+}
